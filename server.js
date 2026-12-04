@@ -44,6 +44,7 @@ const MODEL_MAPPING = {
   'glm-5.3-flash-uncensored': 'glm-5.3-flash-uncensored-fp8:free',
   'glm-5': 'glm-5:free',
   'glm-4.7-flash': 'glm-4.7-flash:free',
+  'grok-4.7': 'grok-4.7:free',
   'claude-haiku-5-5': 'claude-haiku-5-5:free',
   'claude-sonnet-5-5': 'claude-sonnet-5-5:free',
   'claude-opus-5.5': 'claude-opus-5.5:free',
