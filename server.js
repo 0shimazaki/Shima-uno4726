@@ -46,8 +46,6 @@ const MODEL_MAPPING = {
   'glm-4.7-flash': 'glm-4.7-flash:free',
   'grok-4.7': 'grok-4.7:free',
   'claude-haiku-5-5': 'claude-haiku-5-5:free',
-  'claude-sonnet-5-5': 'claude-sonnet-5-5:free',
-  'claude-opus-5.5': 'claude-opus-5.5:free',
   'mimo-v2.6-flash': 'mimo-v2.6-flash:free',
   'mimo-v2.6-pro': 'mimo-v2.6-pro:free',
   'muse-glimmer-30b': 'muse-glimmer-30b:free',
