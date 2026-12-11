@@ -49,7 +49,7 @@ const MODEL_MAPPING = {
   'mimo-v2.6-flash': 'mimo-v2.6-flash:free',
   'mimo-v2.6-pro': 'mimo-v2.6-pro:free',
   'muse-glimmer-30b': 'muse-glimmer-30b:free',
-  'step-5': 'step-5:free',
+  'step-5-preview': 'step-5-preview:free',
   'deepseek-v4.1-flash-1017': 'deepseek-v4.1-flash-1017:free',
   'deepseek-v4-flash': 'deepseek-v4-flash:free',
   'kimi-k3.1-pro': 'kimi-k3.1-pro:free',
