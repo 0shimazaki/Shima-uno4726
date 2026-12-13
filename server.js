@@ -46,6 +46,7 @@ const MODEL_MAPPING = {
   'glm-4.7-flash': 'glm-4.7-flash:free',
   'grok-4.7': 'grok-4.7:free',
   'gpt-6-luna': 'gpt-6-luna:free',
+  'hy3': 'hy3:free',
   'claude-haiku-5-5': 'claude-haiku-5-5:free',
   'mimo-v2.6-flash': 'mimo-v2.6-flash:free',
   'mimo-v2.6-pro': 'mimo-v2.6-pro:free',
@@ -55,6 +56,8 @@ const MODEL_MAPPING = {
   'deepseek-v4.1-flash': 'deepseek-v4.1-flash:free',
   'deepseek-v4-flash': 'deepseek-v4-flash:free',
   'kimi-k3.1-pro': 'kimi-k3.1-pro:free',
+  'k-exaone-2.5': 'k-exaone-2.5:free',
+  'allam-2-7b': 'allam-2-7b:free',
   'minimax-m2.7': 'minimax-m2.7:free'
 };
 
