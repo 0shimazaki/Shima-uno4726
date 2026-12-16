@@ -47,6 +47,7 @@ const MODEL_MAPPING = {
   'claude-haiku-5-5': 'claude-haiku-5-5:free',
   'mimo-v2.6-flash': 'mimo-v2.6-flash:free',
   'muse-glimmer-30b': 'muse-glimmer-30b:free',
+  'mercury-3': 'mercury-3:free',
   'step-5-preview': 'step-5-preview:free',
   'deepseek-v4.1-flash': 'deepseek-v4.1-flash:free',
   'deepseek-v4-flash': 'deepseek-v4-flash:free',
