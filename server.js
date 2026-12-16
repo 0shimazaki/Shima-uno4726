@@ -51,7 +51,6 @@ const MODEL_MAPPING = {
   'step-5-preview': 'step-5-preview:free',
   'deepseek-v4.1-flash': 'deepseek-v4.1-flash:free',
   'deepseek-v4-flash': 'deepseek-v4-flash:free',
-  'kimi-k3.1-pro': 'kimi-k3.1-pro:free',
   'minimax-m2.7': 'minimax-m2.7:free'
 };
 
