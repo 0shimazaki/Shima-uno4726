@@ -35,6 +35,7 @@ const MODEL_MAPPING = {
   'gemma-4-26b': 'gemma-4-26b:free',
   'gemma-4-26b-a4b-it-meromero': 'gemma-4-26b-a4b-it-meromero:free',
   'gemma-4-12b': 'gemma-4-12b:free',
+  'gemini-2.5-flash': 'gemini-2.5-flash:free',
   'gemini-3-flash': 'gemini-3-flash:free',
   'gemini-3.5-flash-lite': 'gemini-3.5-flash-lite:free',
   'gemini-3.6-flash': 'gemini-3.6-flash:free',
@@ -44,6 +45,8 @@ const MODEL_MAPPING = {
   'glm-4.7-flash': 'glm-4.7-flash:free',
   'grok-4.7': 'grok-4.7:free',
   'gpt-6-luna': 'gpt-6-luna:free',
+  'gpt-oss-120b': 'gpt-oss-120b:free',
+  'intern-s2': 'intern-s2:free',
   'claude-haiku-5-5': 'claude-haiku-5-5:free',
   'mimo-v2.6-flash': 'mimo-v2.6-flash:free',
   'muse-glimmer-30b': 'muse-glimmer-30b:free',
@@ -51,7 +54,7 @@ const MODEL_MAPPING = {
   'step-5-preview': 'step-5-preview:free',
   'deepseek-v4.1-flash': 'deepseek-v4.1-flash:free',
   'deepseek-v4-flash': 'deepseek-v4-flash:free',
-  'minimax-m2.7': 'minimax-m2.7:free'
+  'minimax-m3.1-flash': 'minimax-m3.1-flash:free'
 };
 
 const DEFAULT_MODEL = process.env.DEFAULT_MODEL || 'gemma-4-31b-it:free';
