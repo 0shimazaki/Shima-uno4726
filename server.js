@@ -52,6 +52,7 @@ const MODEL_MAPPING = {
   'mimo-v2.6-flash': 'mimo-v2.6-flash:free',
   'muse-glimmer-30b': 'muse-glimmer-30b:free',
   'mercury-3': 'mercury-3:free',
+  'l3-8b-stheno-v3.2': 'l3-8b-stheno-v3.2:free',
   'step-5-preview': 'step-5-preview:free',
   'deepseek-v4.1-flash': 'deepseek-v4.1-flash:free',
   'deepseek-v4-flash': 'deepseek-v4-flash:free',
