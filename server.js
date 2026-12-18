@@ -46,6 +46,7 @@ const MODEL_MAPPING = {
   'grok-4.7': 'grok-4.7:free',
   'gpt-6-luna': 'gpt-6-luna:free',
   'gpt-4.1': 'gpt-4.1:free',
+  'gpt-4.1-mini': 'gpt-4.1-mini:free',
   'gpt-oss-120b': 'gpt-oss-120b:free',
   'claude-haiku-5-5': 'claude-haiku-5-5:free',
   'mimo-v2.6-flash': 'mimo-v2.6-flash:free',
